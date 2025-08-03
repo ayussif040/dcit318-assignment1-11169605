@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketPriceCalculator", "TicketPriceCalculator\TicketPriceCalculator.csproj", "{EEDAC954-E8BE-44E3-8173-EC2CB6189FAE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EEDAC954-E8BE-44E3-8173-EC2CB6189FAE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EEDAC954-E8BE-44E3-8173-EC2CB6189FAE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EEDAC954-E8BE-44E3-8173-EC2CB6189FAE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EEDAC954-E8BE-44E3-8173-EC2CB6189FAE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C031EC32-2658-441A-8CA8-3A245145C0D7}
+	EndGlobalSection
+EndGlobal
